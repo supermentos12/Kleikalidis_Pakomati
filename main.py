@@ -83,7 +83,7 @@ pakomats.pievienot_sutijumu(s2)
 pakomats.pievienot_sutijumu(s3)
 
 pakomats.paradit_visus()
-print("Kopējā cena--", pakomats.aprekina_kopējo_cenu(), "€")
+print("💶Kopējā cena--", pakomats.aprekina_kopējo_cenu(), "€💶")
 
 pakomats.trauslie_sutijumi()
 print("s1 leilāks par s2:", s1 < s2)  # False
